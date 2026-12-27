@@ -6,7 +6,7 @@ title: "Enzo Almeida"
 ::: {.hero-text}
 ## Welcome
 
-I am a first-year PhD student at Università degli Studi di Torino and Collegio Carlo Alberto, interested in applied microeconomics and labour economics.
+I am a first-year PhD student at Università degli Studi di Torino and Collegio Carlo Alberto, interested in applied microeconomics, labour economics and economics of education.
 
 [enzo.aragao@carloalberto.org](mailto:enzo.aragao@carloalberto.org)
 
@@ -19,7 +19,5 @@ I am a first-year PhD student at Università degli Studi di Torino and Collegio 
 :::
 
 ## About
-
-My current research work uses administrative microdata to study workers and firms. I am especially interested in how labour market institutions and migration shape workers' outcomes and economic adjustment.
 
 Before joining the Università degli Studi di Torino and Collegio Carlo Alberto, I worked as pre-doctoral research assistant at Nova SBE and as an intern and consultant at the International Labour Organization.
